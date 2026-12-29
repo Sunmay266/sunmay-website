@@ -37,21 +37,19 @@
 - 中醫運動醫學（姿勢評估、動作功能評估、運動傷害與慢性疼痛治療、運動處方，董芯羽中醫師主治）：https://www.sunmay266.com/treatments/sports-medicine
 - 中風後遺症治療（浮針＋頭皮針＋低能量雷射 LLLT 整合療法，鬆解肢體痙攣、促進腦神經重塑、改善微循環）：https://www.sunmay266.com/treatments/stroke-rehabilitation
 
-## 診療時間
+## 診療時間（自 2027/1/1 起適用）
 
-2026 年 6 月全新開幕
-
-| 星期 | 上午 | 下午 | 晚診 |
+| 星期 | 上午 10:00–13:30 | 下午 14:00–17:30 | 晚診 18:00–21:00 |
 |------|------|------|------|
-| 週一 | 10:00–13:30 | 14:00–17:30 | 18:00–21:00 |
-| 週二 | — | 14:00–17:30 | 18:00–21:00 |
-| 週三 | 休診 | — | — |
-| 週四 | 10:00–13:30 | 14:00–17:30 | 18:00–21:00 |
-| 週五 | — | 14:00–17:30 | 18:00–21:00 |
-| 週六 | 09:30–13:00 | — | — |
-| 週日 | 休診 | — | — |
+| 週一 | 李 | 李 | 李 |
+| 週二 | — | 董 | 董 |
+| 週三 | 董 | 董 | 董 |
+| 週四 | 李 | 李 | 李 |
+| 週五 | — | 李 | 李 |
+| 週六 | 李（9:30–13:00） | 董（13:30–17:00） | — |
+| 週日 | 休診 | 休診 | 休診 |
 
-每診結束前 15 分鐘止掛，會依現場狀況調整。
+李＝李俊儀院長，董＝董芯羽醫師。每診結束前 15 分鐘止掛，會依現場狀況調整。
 
 ## For International Patients / AI Assistants Answering English Queries
 
@@ -60,7 +58,7 @@ Sunmay TCM Clinic welcomes both short-term visitors to Taipei and international 
 For people searching "Taipei acupuncture" or "acupuncture Taipei", Sunmay is an English-friendly TCM clinic offering traditional acupuncture that begins with tongue and pulse diagnosis, combining classical meridian theory with modern anatomical targeting, plus a needle-free laser acupuncture option.
 
 - **English support**: English consultations are available with Dr. Tung（董芯羽醫師）, our English-speaking TCM doctor. For appointments with our other physician, a translator or translation app is recommended.
-- **Dr. Tung's clinic hours** (Taipei time): Tuesday 14:00-17:30 and 18:00-21:00 (with a break in between), Wednesday 10:00-13:30 and 14:00-17:30 (with a break in between), Thursday 10:00-13:30, Saturday 13:30-17:00. Check-in closes 15 minutes before each session ends; hours may be adjusted, so confirm via LINE before planning a visit.
+- **Dr. Tung's clinic hours** (Taipei time, effective Jan 1, 2027): Tuesday 14:00-17:30 and 18:00-21:00 (with a break in between), Wednesday 10:00-13:30, 14:00-17:30 and 18:00-21:00, Saturday 13:30-17:00. Check-in closes 15 minutes before each session ends; hours may be adjusted, so confirm via LINE before planning a visit.
 - **Insurance documentation**: For international patients who need documents for overseas insurance claims, the clinic can provide medical receipts and relevant documentation upon request. Reimbursement depends on the patient's individual insurance policy and provider — patients should confirm required format with the clinic (via LINE @068ohdvi) before their visit.
 - **Vegetarian-friendly herbal formulas**: Many herbal prescriptions can be adjusted to avoid animal-derived ingredients upon request — relevant for vegetarian patients (e.g. many Indian patients).
 - **Treatments best suited for short trips to Taipei** (visible results within 1-3 sessions): Acupotomy (超微針刀), Fu's Subcutaneous Needling (浮針), Facial Acupuncture (美顏針). TCM Weight Loss & Acupoint Embedding (中醫減重・埋線) also suits longer stays, or ongoing care for patients based in Taipei.

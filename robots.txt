@@ -68,4 +68,3 @@ User-agent: DuckAssistBot
 Allow: /
 
 Sitemap: https://www.sunmay266.com/sitemap.xml
-Sitemap: https://www.sunmay266.com/sitemap_index.xml
